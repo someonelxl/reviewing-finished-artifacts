@@ -1,9 +1,9 @@
 ---
-name: reviewing-finished-artifacts
+name: review-finished-work
 description: Use when reviewing a completed text, visual artifact, or a clearly specified portion of one.
 ---
 
-# Reviewing Finished Artifacts
+# Review Finished Work
 
 本Skill按照稳定、通用的成品质量标准，评审本次提供或明确指定的文字、视觉成品或其中一部分。
 
