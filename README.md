@@ -1,10 +1,20 @@
-# Buxing｜文字与视觉成品评审 Skill
+# Buxing｜交稿前，先把真正影响使用的问题找出来
 
-> Review completed text and visual work before delivery.
+> 审核报告、方案、PPT、网页和视频脚本；交给老板、客户或观众前使用。
+>
+> Review business-ready text and visual work before delivery.
 
-这是一个通用审稿 Skill，用来检查已经完成的文字和视觉内容，例如文章、报告、PPT、PDF、网页、表格、图表、图片和视频片段。
+`buxing`是一个面向商业交付的通用审稿 Skill。它主要服务需要把内容交给老板、客户或观众的人，用来审核商业报告、客户方案、PPT、网页和视频脚本。
 
-`buxing`会指出成品哪里不行、为什么影响使用，以及问题修到什么状态才算关闭。它只审不改，并把必须修改的问题和可选优化分开。
+它会指出成品哪里不行、为什么影响使用，以及问题修到什么状态才算关闭。它只审不改，并把必须修改的问题和可选优化分开。
+
+## 适合谁
+
+- 需要审阅汇报和决策材料的管理者、创业者；
+- 需要交付报告、方案和演示材料的咨询、产品与市场团队；
+- 需要检查文章、网页和视频脚本的内容创作者。
+
+学术论文不是`buxing`的核心使用场景。它也不替代学术同行评审、法律意见、财务审计或其他专业审查。
 
 ## 它检查什么
 
@@ -95,11 +105,11 @@ buxing
 
 ## English Summary
 
-This is a practical review skill for completed text and visual work, including articles, reports, presentations, PDFs, web pages, tables, charts, images, and selected video segments.
+This is a practical review skill for completed business-facing text and visual work, including reports, proposals, presentations, PDFs, web pages, tables, charts, images, and selected video segments.
 
-It reviews without rewriting. It checks writing quality, facts and evidence, numerical context, tables, visuals, and internal consistency. The review separates problems that materially affect understanding or use from optional improvements.
+It is designed for people who need to deliver work to managers, clients, or audiences. It reviews without rewriting, checking writing quality, facts and evidence, numerical context, tables, visuals, and internal consistency. The review separates problems that materially affect understanding or use from optional improvements.
 
-The rules are written in Chinese and can be applied to Chinese or English content. Review quality depends on the language and multimodal capabilities of the model and runtime.
+The rules are written in Chinese and can be applied to Chinese or English content. Academic peer review, legal advice, financial audit, and other specialist reviews remain outside its scope.
 
 ## Acknowledgment
 

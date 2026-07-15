@@ -1,6 +1,6 @@
 ---
 name: buxing
-description: Use when reviewing a completed text, visual artifact, or a clearly specified portion of one.
+description: Use before delivering completed business-facing text or visual work, including reports, proposals, presentations, web pages, and video scripts.
 ---
 
 # Buxing
