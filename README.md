@@ -1,10 +1,10 @@
-# 文字与视觉成品评审 Skill
+# Buxing｜文字与视觉成品评审 Skill
 
 > Review completed text and visual work before delivery.
 
 这是一个通用审稿 Skill，用来检查已经完成的文字和视觉内容，例如文章、报告、PPT、PDF、网页、表格、图表、图片和视频片段。
 
-它只审不改，重点找出会影响理解、可信度、正常阅读或视觉传达的实质问题，并把必须修改的问题和可选优化分开。
+`buxing`会指出成品哪里不行、为什么影响使用，以及问题修到什么状态才算关闭。它只审不改，并把必须修改的问题和可选优化分开。
 
 ## 它检查什么
 
@@ -54,14 +54,14 @@ Skill使用三个结论：
 
 ```bash
 git clone \
-  https://github.com/someonelxl/review-finished-work.git \
-  ~/.hermes/skills/analysis/review-finished-work
+  https://github.com/someonelxl/buxing.git \
+  ~/.hermes/skills/analysis/buxing
 ```
 
 加载名称：
 
 ```text
-review-finished-work
+buxing
 ```
 
 其他兼容Agent Skills的运行环境，可以把本仓库的`SKILL.md`放入其常规Skill目录。
@@ -71,20 +71,20 @@ review-finished-work
 审核完整文件：
 
 ```text
-请使用 review-finished-work 审核这份PDF，只审不改。
+请使用 buxing 审核这份PDF，只审不改。
 ```
 
 审核指定部分：
 
 ```text
-请使用 review-finished-work 审核这份报告的第3—8页。
+请使用 buxing 审核这份报告的第3—8页。
 重点检查文字表达、数字证据、表格和内部一致性，只审不改。
 ```
 
 审核一段文字：
 
 ```text
-请使用 review-finished-work 审核下面这段文字。
+请使用 buxing 审核下面这段文字。
 请区分必须修改的问题和可选优化。
 ```
 
