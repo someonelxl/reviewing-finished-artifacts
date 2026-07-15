@@ -1,11 +1,13 @@
 ---
 name: buxing
-description: Use before delivering completed business-facing text or visual work, including reports, proposals, presentations, web pages, and video scripts.
+description: Use when deciding whether a completed report, proposal, presentation, web page, or video script is ready to deliver to a client.
 ---
 
 # Buxing
 
-本Skill按照稳定、通用的成品质量标准，评审本次提供或明确指定的文字、视觉成品或其中一部分。
+网上有很多成熟工具帮你审论文、查代码，但我始终没找到一个适合普通商业使用的：能真正看完整份报告、方案或PPT，直接告诉你这东西到底能不能交给客户。
+
+本Skill面向普通商业使用，按照稳定、通用的成品质量标准，评审本次提供或明确指定的文字、视觉成品或其中一部分。
 
 本Skill只审不改。
 
@@ -185,6 +187,11 @@ description: Use before delivering completed business-facing text or visual work
 - 正常使用尺寸下是否可读；
 - 标题、正文、注释和来源是否有清楚层级；
 - 是否存在裁切、重叠或溢出；
+- 是否存在异常换行、文本框过窄或文字被不自然压缩；
+- 正文、标题、表格和注释中，不得出现因排版挤压导致的单个字符独占一行；
+- 页脚、来源、页码、图例、标签或装饰元素是否与正文及数据发生碰撞；
+- 元素是否过度贴近页面边缘、部分超出画布，或在最终渲染后发生位移和裁切；
+- 是否残留占位文字、模板提示、损坏或缺失图片、空图表、意外空白页或重复页；
 - 对齐和间距是否稳定；
 - 文字与背景的对比度是否足够；
 - 图例、标签和坐标轴是否清楚；
@@ -224,6 +231,7 @@ description: Use before delivering completed business-facing text or visual work
 - 同一数字在不同位置是否保持一致；
 - 文字、数字、表格和视觉是否互相支持；
 - 图表标题和图中内容是否一致；
+- 多页成品的目录、页序、页码、章节、标题层级、字体和颜色是否连续一致；
 - 限制条件是否与主结论直接冲突；
 - 局部结论是否与本次范围内的总体结论冲突。
 
